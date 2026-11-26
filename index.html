@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventos Acadêmicos | Instituto VSB</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <img src="img/logo.svg" alt="VSB" width="36" height="36">
+    <h1>Eventos Acadêmicos</h1>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Cadastrar evento</h2>
+      <form id="form-evento">
+        <label>Título *
+          <input type="text" id="titulo" maxlength="150" required>
+        </label>
+        <label>Descrição
+          <textarea id="descricao" rows="3"></textarea>
+        </label>
+        <div class="linha">
+          <label>Data *
+            <input type="date" id="data_evento" required>
+          </label>
+          <label>Local *
+            <input type="text" id="local" maxlength="100" required>
+          </label>
+        </div>
+        <button type="submit">Cadastrar</button>
+        <p id="mensagem" role="status"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Eventos cadastrados</h2>
+      <p id="status-lista">Carregando...</p>
+      <ul id="lista-eventos" class="lista"></ul>
+    </section>
+  </main>
+
+  <footer class="rodape">Instituto VSB — Projeto Prático Final</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

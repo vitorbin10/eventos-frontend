@@ -1,0 +1,37 @@
+/* Identidade visual reaproveitada do portal Instituto VSB */
+:root {
+  --vsb-navy: #0B1F4B;
+  --vsb-blue: #1E5BD8;
+  --vsb-light: #F2F6FD;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #26324a; background: var(--vsb-light); }
+
+.topo { background: var(--vsb-navy); color: #fff; display: flex; align-items: center; gap: .75rem; padding: .9rem 1.5rem; }
+.topo h1 { font-size: 1.3rem; margin: 0; }
+
+.container { max-width: 820px; margin: 1.5rem auto; padding: 0 1rem; display: grid; gap: 1.5rem; }
+.card { background: #fff; border: 1px solid #dbe3f2; border-radius: 8px; padding: 1.25rem; }
+.card h2 { color: var(--vsb-navy); margin-top: 0; padding-bottom: .4rem; border-bottom: 3px solid var(--vsb-blue); display: inline-block; }
+
+form label { display: block; margin-bottom: .9rem; font-weight: 600; font-size: .95rem; }
+input, textarea { width: 100%; margin-top: .3rem; padding: .55rem; border: 1px solid #b9c6e2; border-radius: 6px; font: inherit; }
+input:focus, textarea:focus { outline: 2px solid var(--vsb-blue); }
+.linha { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 600px) { .linha { grid-template-columns: 1fr; } }
+
+button { background: var(--vsb-blue); color: #fff; border: 0; padding: .65rem 1.4rem; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+button:hover { background: #164bb5; }
+button:disabled { opacity: .6; cursor: wait; }
+
+#mensagem { margin: .8rem 0 0; font-weight: 600; }
+.ok { color: #157347; }
+.erro { color: #b02a37; }
+
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: .8rem; }
+.evento { border: 1px solid #dbe3f2; border-left: 5px solid var(--vsb-blue); border-radius: 6px; padding: .8rem 1rem; background: var(--vsb-light); }
+.evento h3 { margin: 0 0 .3rem; color: var(--vsb-navy); }
+.evento p { margin: .2rem 0; }
+.meta { font-size: .9rem; color: #52617f; }
+
+.rodape { text-align: center; padding: 1.5rem; color: #52617f; font-size: .9rem; }
